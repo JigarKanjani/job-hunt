@@ -24817,3 +24817,11 @@
 | Behavioural Specialist - ABC Team | Recovery Alberta | 2026-11-26 | G | https://ca.indeed.com/viewjob?jk=6ac89ea4415df03d |
 | BUSINESS ADVISOR, ARTIFICIAL INTELLIGENCE, Advisory Services | BDC | 2026-11-26 | G | https://www.linkedin.com/jobs/view/4486554928 |
 | Cost Controller | Brunel | 2026-11-26 | G | https://www.linkedin.com/jobs/view/4495032237 |
+| Business Analyst | LanceSoft, Inc. | 2026-11-28 | J | https://www.linkedin.com/jobs/view/4495331831 |
+| Lead Geomorphologist | WSP in Canada | 2026-11-28 | J | https://www.linkedin.com/jobs/view/4495601025 |
+| Human Resources Specialist (Remote) | Falling Water Dreams | 2026-11-28 | N | https://www.linkedin.com/jobs/view/4495397332 |
+| VMware Administrator | LanceSoft, Inc. | 2026-11-28 | R | https://www.linkedin.com/jobs/view/4495330740 |
+| (CAN) OMNI Customer Fulfillment Associate | Walmart | 2026-11-28 | G | https://ca.indeed.com/viewjob?jk=6c80fc39388dcf06 |
+| Box Office Agent | Grey Eagle Resort & Casino | 2026-11-28 | G | https://www.linkedin.com/jobs/view/4495379893 |
+| Sales Associate | Staples Canada | 2026-11-28 | G | https://www.linkedin.com/jobs/view/4496054361 |
+| Sales Associate-Print&Services | Staples Canada | 2026-11-28 | G | https://www.linkedin.com/jobs/view/4496041724 |
