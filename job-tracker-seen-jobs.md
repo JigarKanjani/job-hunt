@@ -24826,3 +24826,10 @@
 | Sales Associate | Staples Canada | 2026-11-28 | G | https://www.linkedin.com/jobs/view/4496054361 |
 | Sales Associate-Print&Services | Staples Canada | 2026-11-28 | G | https://www.linkedin.com/jobs/view/4496041724 |
 | Principal Technical Consultant, Permitting Specialist | ERM | 2026-11-29 | N | https://www.linkedin.com/jobs/view/4494270589 |
+| Regular Part Time Administrative Assistant II | Pembina Hills School Division | 2026-11-29 | N | https://www.linkedin.com/jobs/view/4495616685 |
+| Senior Urban Planner | TalentCompass | 2026-11-29 | N | https://www.linkedin.com/jobs/view/4496095308 |
+| SCADA Analyst (Geo SCADA) | Dexcent | 2026-11-29 | R | https://www.linkedin.com/jobs/view/4495636222 |
+| Front Desk Agent / Guest Services Agent – Full-Time, Permane | Centro Motel | 2026-11-29 | G | https://ca.indeed.com/viewjob?jk=fec32e0e822797ea |
+| Guest Services Agent | Centro Motel | 2026-11-29 | G | https://ca.indeed.com/viewjob?jk=089a706f104ebd3d |
+| Showroom Administrator | Timeless Furniture Corporation | 2026-11-29 | G | https://ca.indeed.com/viewjob?jk=e0dc11d07f9ccbe9 |
+| Box Office Agent | Grey Eagle Resort & Casino | 2026-11-29 | G | https://www.linkedin.com/jobs/view/4495644189 |
