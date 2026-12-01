@@ -24833,3 +24833,8 @@
 | Guest Services Agent | Centro Motel | 2026-11-29 | G | https://ca.indeed.com/viewjob?jk=089a706f104ebd3d |
 | Showroom Administrator | Timeless Furniture Corporation | 2026-11-29 | G | https://ca.indeed.com/viewjob?jk=e0dc11d07f9ccbe9 |
 | Box Office Agent | Grey Eagle Resort & Casino | 2026-11-29 | G | https://www.linkedin.com/jobs/view/4495644189 |
+| Master Data Domain Lead | Accenture | 2026-12-01 | J | https://www.linkedin.com/jobs/view/4496254967 |
+| 2028 Capital Markets, Global Investment Banking Summer Analy | RBC | 2026-12-01 | N | https://ca.indeed.com/viewjob?jk=0e9c1754f4fc5c3a |
+| 2028 Capital Markets, Global Investment Banking Summer Analy | RBC | 2026-12-01 | N | https://ca.indeed.com/viewjob?jk=3118ad2b4e04a981 |
+| Shipping & Receiving Administrator | Aston Carter | 2026-12-01 | N | https://www.linkedin.com/jobs/view/4496701157 |
+| Equity Research & Investment Analyst (Remote | $120/hr) | Synthires | 2026-12-01 | R | https://www.linkedin.com/jobs/view/4491610826 |
