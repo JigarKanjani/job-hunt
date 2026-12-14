@@ -24838,3 +24838,9 @@
 | 2028 Capital Markets, Global Investment Banking Summer Analy | RBC | 2026-12-01 | N | https://ca.indeed.com/viewjob?jk=3118ad2b4e04a981 |
 | Shipping & Receiving Administrator | Aston Carter | 2026-12-01 | N | https://www.linkedin.com/jobs/view/4496701157 |
 | Equity Research & Investment Analyst (Remote | $120/hr) | Synthires | 2026-12-01 | R | https://www.linkedin.com/jobs/view/4491610826 |
+| Service Operations Administrator & Relief Dispacther | Care Calgary Inc. | 2026-12-14 | J | https://ca.indeed.com/viewjob?jk=b151b5c2c5dfa401 |
+| Reporting Analyst (Contract) | Trans Mountain | 2026-12-14 | J | https://www.linkedin.com/jobs/view/4500916911 |
+| Operations Lead | Origen Exploration Inc. | 2026-12-14 | J | https://www.linkedin.com/jobs/view/4500922628 |
+| Program Coordinator (West Coast) - Remote | Sentrex Health Solutions | 2026-12-14 | N | https://ca.indeed.com/viewjob?jk=96b1dae3540f8be9 |
+| Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-14 | N | https://www.linkedin.com/jobs/view/4495710715 |
+| Physiotherapy Officer | Canadian Armed Forces | Forces armées ca | 2026-12-14 | N | https://www.linkedin.com/jobs/view/4495722205 |
