@@ -24844,3 +24844,28 @@
 | Program Coordinator (West Coast) - Remote | Sentrex Health Solutions | 2026-12-14 | N | https://ca.indeed.com/viewjob?jk=96b1dae3540f8be9 |
 | Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-14 | N | https://www.linkedin.com/jobs/view/4495710715 |
 | Physiotherapy Officer | Canadian Armed Forces | Forces armées ca | 2026-12-14 | N | https://www.linkedin.com/jobs/view/4495722205 |
+| Materials Field Technician/Technologist | Stantec | 2026-12-19 | J | https://ca.indeed.com/viewjob?jk=4224711626c0d751 |
+| Superintendent, Completions Operations | Suncor Energy | 2026-12-19 | J | https://ca.indeed.com/viewjob?jk=d8d406e2121bb3a2 |
+| IT Applications Developer (Analyst, Senior, or Lead) | Parkland Corporation | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504178890 |
+| Strategic Sourcing Analyst | Cribl | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4503323949 |
+| Business Operations Specialist, Alberta Children's Hospital  | University of Calgary | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504188308 |
+| Associate Enterprise Applications Specialist – 2027 | IBM | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504306992 |
+| Global Strategic Buyer Marketing - Calgary Canada | BASF | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4488579338 |
+| Site Assessment and Remediation Lead | Tetra Tech | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504321228 |
+| Senior QA Analyst | Raise | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4503329680 |
+| Technical Support Analyst | Parkland Corporation | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504187417 |
+| Senior Specialist - Cybersecurity | Parkland Corporation | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4504188368 |
+| Performance and Growth Senior Advisor | Suncor Energy | 2026-12-19 | N | https://ca.indeed.com/viewjob?jk=d1e225cdc245144d |
+| Reliability and Risk Senior Advisor | Suncor Energy | 2026-12-19 | N | https://ca.indeed.com/viewjob?jk=71d084be07f31715 |
+| Intermediate/Senior Environmental Specialist | SUMMIT | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4503345445 |
+| Clinical Specialist II - Electrophysiology (Western Canada) | Boston Scientific | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4503341730 |
+| Inside Sales Coordinator | GFL Environmental Inc. | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4503345188 |
+| Senior Business Support Project Analyst | Government of Alberta | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4503338451 |
+| Associate Application Developer - Application Modernization  | IBM | 2026-12-19 | R | https://www.linkedin.com/jobs/view/4504327230 |
+| Systems Analyst | Government of Alberta | 2026-12-19 | R | https://www.linkedin.com/jobs/view/4503335607 |
+| Administrative Support III, Immunization Booking – Health Li | Primary Care Alberta | 2026-12-19 | G | https://ca.indeed.com/viewjob?jk=0c029c620b9bc78e |
+| Administrative Support III | Recovery Alberta | 2026-12-19 | G | https://ca.indeed.com/viewjob?jk=a6f0144ee9cac299 |
+| Associate, Marketing (Southcentre) | OMERS | 2026-12-19 | G | https://ca.indeed.com/viewjob?jk=7be3eefdae1494e2 |
+| Client Engagement Associate | CIBC | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4503331951 |
+| Electronics Associate | Walmart Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4503356051 |
+| Temporary Sales Associate-5 | kate spade new york | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4504327464 |
