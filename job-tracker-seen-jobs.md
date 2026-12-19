@@ -24869,3 +24869,12 @@
 | Client Engagement Associate | CIBC | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4503331951 |
 | Electronics Associate | Walmart Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4503356051 |
 | Temporary Sales Associate-5 | kate spade new york | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4504327464 |
+| Team Leader, CrossIron Mills | Saje Natural Wellness | 2026-12-19 | J | https://ca.indeed.com/viewjob?jk=d0dd66ce700963a1 |
+| Student Supply Chain Coordinator | Bird Construction | 2026-12-19 | J | https://www.linkedin.com/jobs/view/4471646399 |
+| Temporary Part-time Learning Commons Facilitator - Manachaba | Rocky View Schools | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4503381478 |
+| Personal Insurance Advisor | BrokerLink | 2026-12-19 | N | https://www.linkedin.com/jobs/view/4488408374 |
+| Performance Marketing Specialist (Remote, Ottawa) | Blacksmith Agency | 2026-12-19 | R | https://www.linkedin.com/jobs/view/4504367586 |
+| Performance Marketing Specialist (Remote, Victoria) | Blacksmith Agency | 2026-12-19 | R | https://www.linkedin.com/jobs/view/4504358968 |
+| Document Controller, Remediation Program Management | WSP in Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4495334794 |
+| Agent de comptes | National Bank of Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4502592785 |
+| Overnight Associate | Walmart Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4504365611 |
