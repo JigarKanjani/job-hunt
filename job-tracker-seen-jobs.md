@@ -24892,3 +24892,15 @@
 | Bodily Injury, Claims Advisor | TD | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4488491557 |
 | Remote Administrative Coordinator Independent | part time Fl | Lavanya Sugeepan | Best- Of-Life | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4503621162 |
 | Receptionist | CAPITAL AUTO FINANCIAL INC | 2026-12-20 | G | https://www.linkedin.com/jobs/view/4503621289 |
+| Supplier Quality Category/Pillar Lead – Specialized Technolo | Agilent Technologies | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4504536624 |
+| Accounts Payable Specialist | Aston Carter | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4502826879 |
+| Senior Financial Analyst | Aston Carter | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4502837499 |
+| Capital Procurement Advisor | TSG Staffing Services | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4496684197 |
+| Veterinary Assistant and Receptionist | Fuller Animal Specialty Hospital | 2026-12-20 | N | https://ca.indeed.com/viewjob?jk=3909a1dac746017d |
+| Patient Care Coordinator | Visionmax Eye Centre | 2026-12-20 | N | https://ca.indeed.com/viewjob?jk=0c1c8bef49ca7032 |
+| Human Resources Specialist (Remote) | Falling Water Dreams | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4503627277 |
+| Senior Advisor, Coaching & Facilitation Practice | BBA Consultants | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4504547154 |
+| Alberta Impaired Driving Remedial Education Program (AIDREP) | AMA - Alberta Motor Association | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4501553242 |
+| Senior Specialist, Broking and Placement - Commercial | BFL CANADA | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4502562904 |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4504541417 |
+| LIS Deployment Specialist | Agilent Technologies | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4501747309 |
