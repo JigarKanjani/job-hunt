@@ -24878,3 +24878,9 @@
 | Document Controller, Remediation Program Management | WSP in Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4495334794 |
 | Agent de comptes | National Bank of Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4502592785 |
 | Overnight Associate | Walmart Canada | 2026-12-19 | G | https://www.linkedin.com/jobs/view/4504365611 |
+| Commercial Project Coordinator - REMOTE | First Onsite Property Restoration | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4504384920 |
+| Senior Financial Analyst – FP&A | Parkland Corporation | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4504504032 |
+| Coverage Office Administrator | CBI Health | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4501566281 |
+| Cadet Instructors Cadre Officer | Canadian Armed Forces | Forces armées ca | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4495709644 |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4504385834 |
+| Sales Associate II | kate spade new york | 2026-12-20 | G | https://www.linkedin.com/jobs/view/4502598570 |
