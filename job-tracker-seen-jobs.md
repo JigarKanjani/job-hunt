@@ -24884,3 +24884,11 @@
 | Cadet Instructors Cadre Officer | Canadian Armed Forces | Forces armées ca | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4495709644 |
 | Specialist – IT Apps Dev | Parkland Corporation | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4504385834 |
 | Sales Associate II | kate spade new york | 2026-12-20 | G | https://www.linkedin.com/jobs/view/4502598570 |
+| Estimating Lead - Energy Construction Operations | Kiewit | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4487377214 |
+| Senior Finance Analyst - Energy Construction | Kiewit | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4487329584 |
+| Project Coordinator/EIT– Calgary (Civil) | Avia NG Airport Consultants | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4503615409 |
+| Intermediate Materials Technician | EXP | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4488413005 |
+| Lead Mineral Processing Engineer | BBA Consultants | 2026-12-20 | J | https://www.linkedin.com/jobs/view/4502839214 |
+| Bodily Injury, Claims Advisor | TD | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4488491557 |
+| Remote Administrative Coordinator Independent | part time Fl | Lavanya Sugeepan | Best- Of-Life | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4503621162 |
+| Receptionist | CAPITAL AUTO FINANCIAL INC | 2026-12-20 | G | https://www.linkedin.com/jobs/view/4503621289 |
