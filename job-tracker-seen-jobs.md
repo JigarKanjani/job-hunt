@@ -24904,3 +24904,6 @@
 | Senior Specialist, Broking and Placement - Commercial | BFL CANADA | 2026-12-20 | N | https://www.linkedin.com/jobs/view/4502562904 |
 | Specialist – IT Apps Dev | Parkland Corporation | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4504541417 |
 | LIS Deployment Specialist | Agilent Technologies | 2026-12-20 | R | https://www.linkedin.com/jobs/view/4501747309 |
+| Proposals Specialist | Ausenco | 2026-12-21 | J | https://ca.indeed.com/viewjob?jk=05b13b45a69a2e03 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-21 | N | https://www.linkedin.com/jobs/view/4504541836 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-21 | N | https://www.linkedin.com/jobs/view/4504549488 |
