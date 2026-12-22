@@ -24907,3 +24907,29 @@
 | Proposals Specialist | Ausenco | 2026-12-21 | J | https://ca.indeed.com/viewjob?jk=05b13b45a69a2e03 |
 | GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-21 | N | https://www.linkedin.com/jobs/view/4504541836 |
 | GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-21 | N | https://www.linkedin.com/jobs/view/4504549488 |
+| Senior Procurement Specialist | University of Calgary | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=c94524a28d541f82 |
+| Commercial and Development Specialist | Dynasty Power Inc. | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=8517ab4bd71ee78e |
+| Project Coordinator | PCL Construction | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=986d08241b4c96cd |
+| Administrative Coordinator, Finance and Faculty | University of Calgary | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=af257f933b0f9255 |
+| Hearing Aid Specialist or Audiologist (Calgary Region) | Amplifon Canada | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=bb2afb6df2a8f03f |
+| Business Systems Analyst | Canadian Natural | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=8b82e1ee50dac0ee |
+| Inventory & Materials Manager | Zero Point Cryogenics | 2026-12-22 | J | https://ca.indeed.com/viewjob?jk=4718d6952c46cde9 |
+| Senior Contract Specialist | Agilus by Synergie | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4504086560 |
+| Business Systems Analyst | Canadian Natural Resources Limited (CNRL | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4504087528 |
+| Project Coordinator | Promise Robotics | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4505119596 |
+| Inventory Assistant, Receptionist, Western Veterinary Specia | VCA Animal Hospitals | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4504053636 |
+| Junior Retention Analyst | Insureline Platinum | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4504403061 |
+| Specialist I, Customer Operations | Ricoh USA, Inc. | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4505134041 |
+| Senior Data Analyst | VySystems | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4505104960 |
+| Sales & CateringCoordinator | Sheraton | 2026-12-22 | N | https://ca.indeed.com/viewjob?jk=eea16c49ba917141 |
+| Payroll Coordinator | Insight Global | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504091813 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505140128 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505139153 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505128570 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505128553 |
+| PI Advisor I | BrokerLink | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505120439 |
+| Lead Follow Up and Engagement Specialist, Pacesetter Homes | Pacesetter Homes Edmonton | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505113756 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4505131489 |
+| Everpro - Joist Activation & Payments Specialist (Remote Can | EverCommerce | 2026-12-22 | R | https://www.linkedin.com/jobs/view/4505110960 |
+| Advisor Enterprise Consolidations | Enbridge | 2026-12-22 | G | https://ca.indeed.com/viewjob?jk=862294e6b1dabefd |
+| Measurement Specialist | Strathcona Resources Ltd. | 2026-12-22 | G | https://ca.indeed.com/viewjob?jk=0f9925d676d42bdf |
