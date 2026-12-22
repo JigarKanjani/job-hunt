@@ -24933,3 +24933,18 @@
 | Everpro - Joist Activation & Payments Specialist (Remote Can | EverCommerce | 2026-12-22 | R | https://www.linkedin.com/jobs/view/4505110960 |
 | Advisor Enterprise Consolidations | Enbridge | 2026-12-22 | G | https://ca.indeed.com/viewjob?jk=862294e6b1dabefd |
 | Measurement Specialist | Strathcona Resources Ltd. | 2026-12-22 | G | https://ca.indeed.com/viewjob?jk=0f9925d676d42bdf |
+| UKG Benefits Lead | KPMG Canada | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4496713273 |
+| Supply Coordinator | Alberta Health Services | 2026-12-22 | J | https://www.linkedin.com/jobs/view/4504446285 |
+| Coordinator | Alberta Health Services | 2026-12-22 | N | https://ca.indeed.com/viewjob?jk=8cc8a8e99a2ebcc0 |
+| Coordinator | Alberta Health Services | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504425973 |
+| Coordinator, Construction Services | Defence Construction Canada | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504443529 |
+| Coordinator Construction Services | Defence Construction Canada | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504451017 |
+| Coordinator, Facility Management | Defence Construction Canada | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504434875 |
+| Coordinator, Facility Management | Defence Construction Canada | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4504430943 |
+| Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4495710715 |
+| BANKING ADVISOR | National Bank of Canada | 2026-12-22 | N | https://www.linkedin.com/jobs/view/4503180415 |
+| IT Analyst II | Alberta Health Services | 2026-12-22 | R | https://ca.indeed.com/viewjob?jk=a18ab5108cdb5b9a |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-22 | R | https://www.linkedin.com/jobs/view/4505181365 |
+| CAS EP Mapping Specialist - Alberta | Medtronic | 2026-12-22 | R | https://www.linkedin.com/jobs/view/4499279514 |
+| Rental Sales Agent (Calgary International Airport) | SIXT | 2026-12-22 | G | https://www.linkedin.com/jobs/view/4496393338 |
+| Controller, Family Office | KPMG Canada | 2026-12-22 | G | https://www.linkedin.com/jobs/view/4489196746 |
