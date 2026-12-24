@@ -24948,3 +24948,21 @@
 | CAS EP Mapping Specialist - Alberta | Medtronic | 2026-12-22 | R | https://www.linkedin.com/jobs/view/4499279514 |
 | Rental Sales Agent (Calgary International Airport) | SIXT | 2026-12-22 | G | https://www.linkedin.com/jobs/view/4496393338 |
 | Controller, Family Office | KPMG Canada | 2026-12-22 | G | https://www.linkedin.com/jobs/view/4489196746 |
+| HR Coordinator (Calgary) | Nippon Express | 2026-12-24 | J | https://ca.indeed.com/viewjob?jk=5b9be36495c1309e |
+| Events and Engagement Specialist, Hotchkiss Brain Institute | University of Calgary | 2026-12-24 | J | https://ca.indeed.com/viewjob?jk=00f2d40312f9e849 |
+| HSE Coordinator | Higher Ground Consulting | 2026-12-24 | J | https://ca.indeed.com/viewjob?jk=829e2b55bb5c0715 |
+| Procurement Manager (Contract) | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | J | https://ca.indeed.com/viewjob?jk=cf58642f94167582 |
+| Material Program Manager | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | J | https://ca.indeed.com/viewjob?jk=9e900cfdbe67d3e6 |
+| Senior Analyst, CMHC | KV Capital | 2026-12-24 | J | https://www.linkedin.com/jobs/view/4478131193 |
+| Automation Specialist (Engineer, E.I.T. or Technologist) - M | Spartan Controls | 2026-12-24 | J | https://www.linkedin.com/jobs/view/4504952642 |
+| Emergency Shelter Worker - Days (2507) | Calgary Drop IN & Rehab Society Centre | 2026-12-24 | N | https://ca.indeed.com/viewjob?jk=dcda37229a888513 |
+| Sr. Department Administrator (EEE), Faculty of Science | University of Calgary | 2026-12-24 | N | https://ca.indeed.com/viewjob?jk=ab07ed03c445383d |
+| Wellness WHS Specialist | Amazon | 2026-12-24 | N | https://www.linkedin.com/jobs/view/4506107773 |
+| Intake Coordinator | Bissell Centre | 2026-12-24 | N | https://www.linkedin.com/jobs/view/4506110932 |
+| Employment Support Worker | Bissell Centre | 2026-12-24 | N | https://www.linkedin.com/jobs/view/4506126264 |
+| Service Navigator | Bissell Centre | 2026-12-24 | N | https://www.linkedin.com/jobs/view/4506131186 |
+| Process Specialist, Lab | City of Calgary | 2026-12-24 | R | https://ca.indeed.com/viewjob?jk=eaa99c62b1b3d931 |
+| ILS Specialist (Reliability & Maintainability Engineer) | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | R | https://ca.indeed.com/viewjob?jk=c36ff929afad36b9 |
+| SAP QM Functional Analyst | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | R | https://ca.indeed.com/viewjob?jk=d1500eeeb473de17 |
+| Research Associate, Epidemiology | University of Calgary | 2026-12-24 | G | https://ca.indeed.com/viewjob?jk=7f13619408fcf2a3 |
+| Project Scheduler | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | G | https://ca.indeed.com/viewjob?jk=532c5aab737655cf |
