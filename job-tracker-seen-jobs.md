@@ -24966,3 +24966,26 @@
 | SAP QM Functional Analyst | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | R | https://ca.indeed.com/viewjob?jk=d1500eeeb473de17 |
 | Research Associate, Epidemiology | University of Calgary | 2026-12-24 | G | https://ca.indeed.com/viewjob?jk=7f13619408fcf2a3 |
 | Project Scheduler | KIDDE-DEUGRA Brandschutzsysteme GmbH | 2026-12-24 | G | https://ca.indeed.com/viewjob?jk=532c5aab737655cf |
+| Field Coordinator | BUILD IT | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506310696 |
+| Senior Financial Analyst – FP&A | Parkland Corporation | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506328035 |
+| Analyste adjoint ou analyste adjointe des contrats | Co-operators Assurance et services finan | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4505208904 |
+| Associate Contract Analyst | Co-operators | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506326254 |
+| Generalist Analyst III - Wealth Operations Processing | ATB Financial | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506327218 |
+| Senior Financial Analyst | Alberta Health Services | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4505222268 |
+| Branch Care Coordinator | Air Liquide | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4483153435 |
+| Senior Specialist - Cybersecurity | Sunoco LP | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4505225329 |
+| AltaGas - Supervisor, Terminal Operations - AFS | AltaGas Ltd. | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4505230127 |
+| Equipment Rentals Specialist (CB) | Clark Builders | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506309546 |
+| Guest Experience & Administrative Coordinator | The Melanin Studio Ltd | 2026-12-25 | N | https://ca.indeed.com/viewjob?jk=a9a839241ba26982 |
+| Analyst, Fisheries Biologist (Fixed Term) | ERM | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4504239096 |
+| Research Coordinator | Covenant Health Canada | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4502578293 |
+| Environmental Coordinator (CB) | Clark Builders | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506308589 |
+| Residential Property Administrator | Avenue Living Residential | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4505216766 |
+| Physiotherapy Officer | Canadian Armed Forces | Forces armées ca | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495722205 |
+| Coordinator I | Alberta Health Services | 2026-12-25 | R | https://ca.indeed.com/viewjob?jk=e8b7d12cc9b65a77 |
+| Front Desk Agent/Night Auditor | Holiday Inn Express and Suites | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=0bf6136f0eae1494 |
+| Administrative Support IV | Alberta Health Services | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=a396c2a48af99bf1 |
+| Administrative Support IV | Alberta Health Services | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4505221297 |
+| Sales Associate | Staples Canada | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4506321244 |
+| Civil Engineer Specialist | Rogers Communications | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4498420065 |
+| Clinical Support Coordinator (2026-1620) | Carewest Innovative Health Care | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4506326396 |
