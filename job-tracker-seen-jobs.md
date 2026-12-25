@@ -25007,3 +25007,19 @@
 | GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506324707 |
 | Research Associate, Oncology | University of Calgary | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=c4069ea9607b12cd |
 | Research Associate, Chemical and Petroleum Engineering | University of Calgary | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=e0cb08aff7f74323 |
+| Finance Coordinator | SGS | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4500783157 |
+| CWB Welding Supervisor / Field Quality Coordinator | SGS | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4503533939 |
+| Staff Operations Process Engineer - FC PDO | Cenovus Energy | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4498226144 |
+| Ntl Business Sales Advisor | Rogers Communications | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4505241525 |
+| Sales Specialist (Multi Dwelling Unit) | Rogers Communications | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4498651400 |
+| Senior Project Coordinator | Johnson Controls | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495734824 |
+| EFAP Counsellor (In Person, Children, Youth & Families) | Homewood Health Centre | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4497329406 |
+| EFAP Counsellor (In Person, Children, Youth & Families) | Homewood Health Centre | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4497315846 |
+| EFAP Counsellor (In Person, Children, Youth & Families) | Homewood Health Centre | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4497328423 |
+| EFAP Counsellor (In Person, Children, Youth & Families) | Homewood Health Centre | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4497333166 |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4506353195 |
+| Service Desk Analyst - Tier 2 | Yardstick Technologies Inc. | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4498278230 |
+| Sales Associate | Rogers Communications | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4498639829 |
+| Temporary Sales Associate - Part-Time | Calvin Klein | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4478156320 |
+| (CAN) Overnight Associate | Walmart Canada | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4490082070 |
+| Sales Associate | Minto Group | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4489962634 |
