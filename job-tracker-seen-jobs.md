@@ -25039,3 +25039,5 @@
 | System Capacity Analytics Developer | Covenant Health Canada | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4504257970 |
 | Personal Banking Associate - Future Opportunities in Southea | TD | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4498208571 |
 | Cost Controller | Turner & Townsend | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4472552894 |
+| Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495710715 |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4506377321 |
