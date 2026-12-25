@@ -25023,3 +25023,19 @@
 | Temporary Sales Associate - Part-Time | Calvin Klein | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4478156320 |
 | (CAN) Overnight Associate | Walmart Canada | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4490082070 |
 | Sales Associate | Minto Group | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4489962634 |
+| Consultant, Environmental Assessment Project Coordinator | ERM | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4504262736 |
+| Directeur ou directrice, Oracle Cloud ERP Finance | Deloitte | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4481699417 |
+| Lead Legal Counsel | WSP in Canada | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4462531904 |
+| Consultant, Safe and Sustainable Operations | ERM | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4504261887 |
+| Senior Financial Analyst | Alberta Health Services | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4505264011 |
+| Coordinator | Alberta Health Services | 2026-12-25 | N | https://ca.indeed.com/viewjob?jk=a964025182372c5f |
+| Junk Removal Specialist | 1-800-GOT-JUNK? | 2026-12-25 | N | https://ca.indeed.com/viewjob?jk=c91454737be262cc |
+| Environmental Field Program Coordinator | Jacobs | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4490005749 |
+| Piping Field Coordinator - Energy Construction | Kiewit | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4481387645 |
+| Human Resources Administrator | Canadian Armed Forces | Forces armées ca | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495717425 |
+| Financial Services Administrator | Canadian Armed Forces | Forces armées ca | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495714490 |
+| IT Analyst II | Alberta Health Services | 2026-12-25 | R | https://ca.indeed.com/viewjob?jk=0447895f2fcba206 |
+| Office Administrator | Charis Counselling | 2026-12-25 | R | https://ca.indeed.com/viewjob?jk=b2476696d4f74c2f |
+| System Capacity Analytics Developer | Covenant Health Canada | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4504257970 |
+| Personal Banking Associate - Future Opportunities in Southea | TD | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4498208571 |
+| Cost Controller | Turner & Townsend | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4472552894 |
