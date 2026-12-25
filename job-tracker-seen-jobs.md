@@ -24989,3 +24989,21 @@
 | Sales Associate | Staples Canada | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4506321244 |
 | Civil Engineer Specialist | Rogers Communications | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4498420065 |
 | Clinical Support Coordinator (2026-1620) | Carewest Innovative Health Care | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4506326396 |
+| Regional Procurement Manager | Halo Recruitment Group | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4504841436 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506316835 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506312907 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-25 | J | https://www.linkedin.com/jobs/view/4506332255 |
+| Lessons Coordinator | Long & McQuade | 2026-12-25 | N | https://ca.indeed.com/viewjob?jk=1f4de60e1a83e92e |
+| Cmty Disability & Addictions Support Worker | Above and Beyond Care Services Inc | 2026-12-25 | N | https://ca.indeed.com/viewjob?jk=3258c1bd56f2dfd9 |
+| Accounts Receivable/Billing Administrator | Vertex Resource Group Ltd. | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4504249230 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506328516 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506327577 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506314892 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506317788 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506334215 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506324709 |
+| GOAPRDJP000001081 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506326639 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506330290 |
+| GOAPRDJP000001080 – Administrative Assistant – Intermediate | S M Software Solutions Inc | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4506324707 |
+| Research Associate, Oncology | University of Calgary | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=c4069ea9607b12cd |
+| Research Associate, Chemical and Petroleum Engineering | University of Calgary | 2026-12-25 | G | https://ca.indeed.com/viewjob?jk=e0cb08aff7f74323 |
