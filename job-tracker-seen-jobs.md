@@ -25041,3 +25041,5 @@
 | Cost Controller | Turner & Townsend | 2026-12-25 | G | https://www.linkedin.com/jobs/view/4472552894 |
 | Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-25 | N | https://www.linkedin.com/jobs/view/4495710715 |
 | Specialist – IT Apps Dev | Parkland Corporation | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4506377321 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4506382244 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4506372825 |
