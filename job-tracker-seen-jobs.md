@@ -25051,3 +25051,14 @@
 | Tool Crib Lead | Johnson Controls | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4480614417 |
 | Service Quality Coordinator | Yardstick Technologies Inc. | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4498833265 |
 | Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4495710715 |
+| EDI Analyst (Temporary) | Parkland Corporation | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4506606417 |
+| Accounts Payable Coordinator | RECRUITMENT PARTNERS INC. | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4498901187 |
+| Analyst II, Commercial Financing | First National Financial LP | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4496620851 |
+| District Team Lead | WIRELESSWAVE / WAVE SANS FIL | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4504616416 |
+| Senior Security Analyst, Governance, Risk & Compliance | Millennium EMS Solutions Ltd. | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4497551111 |
+| Directeur ou directrice, Oracle Cloud ERP Finance | Deloitte | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4481907280 |
+| Insurance Advisor | Western Financial Group | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4489579584 |
+| Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4495710715 |
+| Specialist – IT Apps Dev | Parkland Corporation | 2026-12-26 | R | https://www.linkedin.com/jobs/view/4506602720 |
+| Front Desk | Barlow Trail | Cactus Club Cafe | 2026-12-26 | G | https://www.linkedin.com/jobs/view/4247070669 |
+| Front Desk | Stephen Avenue | Cactus Club Cafe | 2026-12-26 | G | https://www.linkedin.com/jobs/view/4249431364 |
