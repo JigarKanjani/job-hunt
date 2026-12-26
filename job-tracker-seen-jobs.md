@@ -25062,3 +25062,7 @@
 | Specialist – IT Apps Dev | Parkland Corporation | 2026-12-26 | R | https://www.linkedin.com/jobs/view/4506602720 |
 | Front Desk | Barlow Trail | Cactus Club Cafe | 2026-12-26 | G | https://www.linkedin.com/jobs/view/4247070669 |
 | Front Desk | Stephen Avenue | Cactus Club Cafe | 2026-12-26 | G | https://www.linkedin.com/jobs/view/4249431364 |
+| Materials Technician - Calgary | WSP in Canada | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4489587472 |
+| Digital Marketing & Communications Coordinator | EECOL Electric | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4489300259 |
+| Strategic Projects & Administration Specialist | Sage Seniors Association | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4505299551 |
+| Strategic Projects & Administration Specialist | Sage | 2026-12-26 | R | https://ca.indeed.com/viewjob?jk=7a2e970327082357 |
