@@ -25043,3 +25043,11 @@
 | Specialist – IT Apps Dev | Parkland Corporation | 2026-12-25 | R | https://www.linkedin.com/jobs/view/4506377321 |
 | GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4506382244 |
 | GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4506372825 |
+| Supplier Quality Specialist | SKF Group | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4496136008 |
+| Senior Business Systems Analyst (SimCorp Dimension) - Platfo | Alberta Investment Management Corporatio | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4498588432 |
+| Materials Coordinator | Dow | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4495419952 |
+| Product Operations Lead | Southgate Centre | lululemon | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4496135954 |
+| Hydrocarbons Operations Performance Engineer | Dow | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4495436220 |
+| Tool Crib Lead | Johnson Controls | 2026-12-26 | J | https://www.linkedin.com/jobs/view/4480614417 |
+| Service Quality Coordinator | Yardstick Technologies Inc. | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4498833265 |
+| Social Work Officer | Canadian Armed Forces | Forces armées ca | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4495710715 |
