@@ -25071,3 +25071,9 @@
 | Marketing & Brokerage Growth Coordinator | The Agency RE | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4505507312 |
 | Grid Operations Coordinator / Coordonateur des opérations du | ENERCON | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4503429342 |
 | IT Financial Analyst | ARC BUSINESS SOLUTIONS | 2026-12-27 | R | https://ca.indeed.com/viewjob?jk=ed7a78b43b337b81 |
+| Senior Consultant, Business Operations - Digital Customer | Deloitte | 2026-12-27 | J | https://www.linkedin.com/jobs/view/4498935924 |
+| Stage Experience Lead - Full Time | SEPHORA | 2026-12-27 | J | https://www.linkedin.com/jobs/view/4506664229 |
+| Senior Consultant, Business Operations - Digital Customer | Deloitte | 2026-12-27 | J | https://www.linkedin.com/jobs/view/4498940719 |
+| Client Experience Coordinator | Podium Physiotherapy | 2026-12-27 | N | https://ca.indeed.com/viewjob?jk=99266fa43d4213ad |
+| Remote Administrative Coordinator - Independent Career chang | Lavanya Sugeepan | Best- Of-Life | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4505523859 |
+| Insurance Advisor, Personal Lines- Customer Service | BrokerLink | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4475006055 |
