@@ -25069,3 +25069,5 @@
 | Hospitality Operations & Business Development Coordinator | Mr. Schnapp's Pub and Grill | 2026-12-27 | J | https://ca.indeed.com/viewjob?jk=3401ed3c3d7c4b25 |
 | Beauty Specialist, Hourly Part Time Flexible Shifts | Shoppers Drug Mart | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4506609754 |
 | Marketing & Brokerage Growth Coordinator | The Agency RE | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4505507312 |
+| Grid Operations Coordinator / Coordonateur des opérations du | ENERCON | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4503429342 |
+| IT Financial Analyst | ARC BUSINESS SOLUTIONS | 2026-12-27 | R | https://ca.indeed.com/viewjob?jk=ed7a78b43b337b81 |
