@@ -25066,3 +25066,6 @@
 | Digital Marketing & Communications Coordinator | EECOL Electric | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4489300259 |
 | Strategic Projects & Administration Specialist | Sage Seniors Association | 2026-12-26 | N | https://www.linkedin.com/jobs/view/4505299551 |
 | Strategic Projects & Administration Specialist | Sage | 2026-12-26 | R | https://ca.indeed.com/viewjob?jk=7a2e970327082357 |
+| Hospitality Operations & Business Development Coordinator | Mr. Schnapp's Pub and Grill | 2026-12-27 | J | https://ca.indeed.com/viewjob?jk=3401ed3c3d7c4b25 |
+| Beauty Specialist, Hourly Part Time Flexible Shifts | Shoppers Drug Mart | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4506609754 |
+| Marketing & Brokerage Growth Coordinator | The Agency RE | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4505507312 |
