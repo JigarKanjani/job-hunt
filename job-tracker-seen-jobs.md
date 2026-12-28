@@ -25084,3 +25084,5 @@
 | Remote Administrative Assistant Independent  part time -Flex | Lavanya Sugeepan | Best- Of-Life | 2026-12-28 | N | https://www.linkedin.com/jobs/view/4505548030 |
 | Change Management Specialist | ALL JANS | 2026-12-28 | N | https://www.linkedin.com/jobs/view/4505538356 |
 | (CAN) Stocking 1 Team Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506671424 |
+| Human Resources Coordinator | People Store Staffing | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4505568112 |
+| Senior Renewable Energy Analytics & Performance Lead | DNV | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4480690244 |
