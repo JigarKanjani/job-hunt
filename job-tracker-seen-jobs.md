@@ -25086,3 +25086,20 @@
 | (CAN) Stocking 1 Team Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506671424 |
 | Human Resources Coordinator | People Store Staffing | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4505568112 |
 | Senior Renewable Energy Analytics & Performance Lead | DNV | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4480690244 |
+| Technical Support Analyst | STEP Innovations Inc. | 2026-12-28 | J | https://ca.indeed.com/viewjob?jk=735e4317c1546c9c |
+| Alberta Events Lead | Primetime Sports Company | 2026-12-28 | J | https://ca.indeed.com/viewjob?jk=1fa77ba7210f6137 |
+| Assistant Inventory Coordinator, Calgary Animal Referral and | VCA Animal Hospitals | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4504974317 |
+| Specialist, People | Walmart Canada | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4506828720 |
+| Business Analyst- Payments (CHAPS/RTGS) | Galent | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4505031423 |
+| Senior Cyber Security Analyst - Corporate | Bird Construction | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4499282146 |
+| SAP – Test Coordinator | MatchBox Consulting Group | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4506825843 |
+| (CAN) Asset Protection Operations Team Associate | Walmart Canada | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4506824937 |
+| Cloud Administrator | STEP Innovations Inc. | 2026-12-28 | N | https://ca.indeed.com/viewjob?jk=f44964be1e90b627 |
+| CND OHT Coordinator, Performance Monitoring and Quality Impr | Langs | 2026-12-28 | N | https://ca.indeed.com/viewjob?jk=b8965c47b4e6320f |
+| Customer Experience Specialist (RFR) | Omnie | 2026-12-28 | R | https://ca.indeed.com/viewjob?jk=d9d907f80759fa90 |
+| c# Azure Developer-@Remote-(Canada) | BURGEON IT SERVICES | 2026-12-28 | R | https://www.linkedin.com/jobs/view/4505025619 |
+| Receptionist/Administration Assistant | Delta Facilities Maintenance | 2026-12-28 | G | https://ca.indeed.com/viewjob?jk=befd0240b1686095 |
+| Safety Specialist | S&S Activewear | 2026-12-28 | G | https://ca.indeed.com/viewjob?jk=230e837971e3d8dd |
+| Wealth Associate | National Bank of Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4505038225 |
+| Deli Bakery Team Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506826781 |
+| OMNI Customer Fulfillment Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506842396 |
