@@ -25077,3 +25077,10 @@
 | Client Experience Coordinator | Podium Physiotherapy | 2026-12-27 | N | https://ca.indeed.com/viewjob?jk=99266fa43d4213ad |
 | Remote Administrative Coordinator - Independent Career chang | Lavanya Sugeepan | Best- Of-Life | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4505523859 |
 | Insurance Advisor, Personal Lines- Customer Service | BrokerLink | 2026-12-27 | N | https://www.linkedin.com/jobs/view/4475006055 |
+| Fan Engagement Specialist | Calgary Sports and Entertainment Corpora | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4505540273 |
+| Business Analyst | ALL JANS | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4505539331 |
+| Contracts Administrator Lead | RECRUITMENT PARTNERS INC. | 2026-12-28 | J | https://www.linkedin.com/jobs/view/4506658713 |
+| Power Electronics and Motor Control Specialist | Aesiron Technologies Inc | 2026-12-28 | N | https://www.linkedin.com/jobs/view/4505526953 |
+| Remote Administrative Assistant Independent  part time -Flex | Lavanya Sugeepan | Best- Of-Life | 2026-12-28 | N | https://www.linkedin.com/jobs/view/4505548030 |
+| Change Management Specialist | ALL JANS | 2026-12-28 | N | https://www.linkedin.com/jobs/view/4505538356 |
+| (CAN) Stocking 1 Team Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506671424 |
