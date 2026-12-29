@@ -25103,3 +25103,6 @@
 | Wealth Associate | National Bank of Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4505038225 |
 | Deli Bakery Team Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506826781 |
 | OMNI Customer Fulfillment Associate | Walmart Canada | 2026-12-28 | G | https://www.linkedin.com/jobs/view/4506842396 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4506891556 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4506899108 |
+| User Onboarding Specialist- IT | Accurate Network Services | 2026-12-29 | R | https://ca.indeed.com/viewjob?jk=63c3ae8370d88b57 |
