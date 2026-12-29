@@ -25106,3 +25106,25 @@
 | GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4506891556 |
 | GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4506899108 |
 | User Onboarding Specialist- IT | Accurate Network Services | 2026-12-29 | R | https://ca.indeed.com/viewjob?jk=63c3ae8370d88b57 |
+| Supply Chain Business Analyst | Alta Genetics | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4496831107 |
+| Warranty and Inventory Coordinator | Modexus Solutions | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4499432840 |
+| Project Controls Lead, Earned Value (Contract) | Trans Mountain | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4499761915 |
+| Digital Delivery Lead ( IM ) | Turner & Townsend | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4498618876 |
+| Settlements Analyst | Centalion | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4475541438 |
+| Governance & Implementation Advisor (Contract) | Trans Mountain | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4504416650 |
+| Training & Onboarding Coordinator | Trans Mountain | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4502491366 |
+| Expression of Interest – Lead - Energy Transition and Hydroc | Wood | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4496847729 |
+| Analyst/ Associate  - RBC Rundle, Global Energy Investment B | RBC | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4499430787 |
+| Senior Accounting Specialist, Onboarding | Cloudbeds | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4491524720 |
+| Capital Planning Coordinator | Fairmont Hotels & Resorts | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4499459752 |
+| Opportunity Management Advisor - Tailings | Imperial Oil | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4499291777 |
+| Grant Coordinator | City of Medicine Hat | 2026-12-29 | J | https://www.linkedin.com/jobs/view/4505875714 |
+| Client Care Coordinator | Physio 1 Airdrie Physiotherapy and Massa | 2026-12-29 | N | https://ca.indeed.com/viewjob?jk=fe3378b7516b9c2a |
+| Home Advisor, RBC Advice Centre | RBC | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4499272452 |
+| GOAPRDJP000001085 – Business Analyst | S M Software Solutions Inc | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4507058176 |
+| GOAPRDJP000001078 – Change Management Specialist | S M Software Solutions Inc | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4507060123 |
+| Intern, Maintenance Administrator | Saputo Inc. | 2026-12-29 | N | https://www.linkedin.com/jobs/view/4491532607 |
+| Automation Services | Wood | 2026-12-29 | R | https://www.linkedin.com/jobs/view/4499278740 |
+| Desktop Support Technician | Robert Half | 2026-12-29 | R | https://www.linkedin.com/jobs/view/4506222313 |
+| Sales Associate | Staples Canada | 2026-12-29 | G | https://www.linkedin.com/jobs/view/4499279520 |
+| Sales Associate | Staples Canada | 2026-12-29 | G | https://www.linkedin.com/jobs/view/4499449313 |
